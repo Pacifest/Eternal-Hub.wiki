@@ -1,9 +1,7 @@
-[![Discord Server](https://cdn.discordapp.com/attachments/959244001234530304/1044466955786133564/discordlogoinvite.png)](https://discord.gg/UEVurn7mbp)
-Server invite
-
 # Literally just information about Eternal Hub
 
-**You can join our discord by clicking [here](https://discord.gg/UEVurn7mbp)**
+[![Discord Server](https://cdn.discordapp.com/attachments/959244001234530304/1044466955786133564/discordlogoinvite.png)](https://discord.gg/UEVurn7mbp)
+join our discord server
 
 # Script
 - [raw](https://raw.githubusercontent.com/Pacifest/Eternal-Hub/main/Eternal%20Hub%20Public.lua)
