@@ -10,7 +10,7 @@ join our discord server
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Pacifest/Eternal-Hub/main/Eternal%20Hub%20Public.lua"))()
 ```
 # Developers
-- D00M 
+- doom 
 > Mil#1522
 - owner
 > Owner#8417
