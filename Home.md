@@ -15,4 +15,4 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/Pacifest/Eternal-Hub/
 - owner
 > Owner#8417
 
-### **!ALL OTHER INFORMATION CAN BE FOUND IN THE [DISCORD SERVER](https://discord.gg/UEVurn7mbp)!**
+### **!ALL OTHER INFORMATION CAN BE FOUND IN THE [DISCORD SERVER](http://www.eternaladmin.ml/)!**
