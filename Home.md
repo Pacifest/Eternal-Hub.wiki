@@ -1,3 +1,6 @@
+
+# THIS IS OUTDATED DO NOT USE
+
 # Literally just information about Eternal Hub
 
 [![Discord Server](https://cdn.discordapp.com/attachments/959244001234530304/1044466955786133564/discordlogoinvite.png)](http://www.eternaladmin.ml/)
@@ -12,7 +15,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/Pacifest/Eternal-Hub/
 # Developers
 - doom 
 > Mil#1522
-- owner
-> Owner#8417
+- spider-man
+> spider man#0381
 
 ### **!ALL OTHER INFORMATION CAN BE FOUND IN THE [DISCORD SERVER](http://www.eternaladmin.ml/)!**
